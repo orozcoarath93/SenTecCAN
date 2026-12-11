@@ -11,7 +11,7 @@
 #include "can_loopback.h"
 
 /* A 0.5 Hz cycle consists of 1000 ms on and 1000 ms off. */
-#define LED_HALF_PERIOD_MS 1000  // Define una constante o macro para el medio periodo del LED en milisegundos
+#define LED_HALF_PERIOD_MS 500  // Define una constante o macro para el medio periodo del LED en milisegundos
 #define LED_TASK_STACK_SIZE 256
 
 #define CAN_TASK_STACK_SIZE 1024
